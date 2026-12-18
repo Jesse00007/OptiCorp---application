@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "filename": "Request #1.txt",
+    "content": "Request incoming\n======================\nLook over application of Gaton Meyers.\nApplication type: Dispatcher\n======================\nName:         Gaton\nSurname:      Meyers\nCity:         Pretoria\nRole:         Dispatcher\n\nPast experience:\n  3 years logistics coordination at DHL. Familiar with route planning software.\n======================\nSuggested Username: gat_meyers\nSuggested Password: G@t0nM3y!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 2,
+    "filename": "Request #2.txt",
+    "content": "Request incoming\n======================\nLook over application of Themba Dlamini.\nApplication type: Dispatcher\n======================\nName:         Themba\nSurname:      Dlamini\nCity:         Johannesburg\nRole:         Dispatcher\n\nPast experience:\n  Former warehouse supervisor at Takealot for 4 years. Managed 12-vehicle fleet.\n======================\nSuggested Username: the_dlamini\nSuggested Password: Th3mba#Dlm!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 3,
+    "filename": "Request #3.txt",
+    "content": "Request incoming\n======================\nLook over application of Priya Naidoo.\nApplication type: Dispatcher\n======================\nName:         Priya\nSurname:      Naidoo\nCity:         Durban\nRole:         Dispatcher\n\nPast experience:\n  2 years as last-mile delivery coordinator at Aramex Durban branch.\n======================\nSuggested Username: pri_naidoo\nSuggested Password: Pr!yaN@id00\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 4,
+    "filename": "Request #4.txt",
+    "content": "Request incoming\n======================\nLook over application of Kobus van der Merwe.\nApplication type: Dispatcher\n======================\nName:         Kobus\nSurname:      van der Merwe\nCity:         Cape Town\nRole:         Dispatcher\n\nPast experience:\n  5 years freight dispatch at DSV Solutions. Strong Dijkstra routing knowledge.\n======================\nSuggested Username: kob_vdmerwe\nSuggested Password: K0bus#Vdm!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 5,
+    "filename": "Request #5.txt",
+    "content": "Request incoming\n======================\nLook over application of Amahle Zulu.\nApplication type: Dispatcher\n======================\nName:         Amahle\nSurname:      Zulu\nCity:         Johannesburg\nRole:         Dispatcher\n\nPast experience:\n  Recent graduate in Supply Chain Management (UNISA). No prior experience.\n======================\nSuggested Username: ama_zulu\nSuggested Password: Am@hleZ_99\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 6,
+    "filename": "Request #6.txt",
+    "content": "Request incoming\n======================\nLook over application of Marco Ferreira.\nApplication type: Dispatcher\n======================\nName:         Marco\nSurname:      Ferreira\nCity:         Cape Town\nRole:         Dispatcher\n\nPast experience:\n  3 years with Checkers Distribution. Handled Cape Metro deliveries.\n======================\nSuggested Username: mar_ferreira\nSuggested Password: M@rc0F3rr!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 7,
+    "filename": "Request #7.txt",
+    "content": "Request incoming\n======================\nLook over application of Lerato Sithole.\nApplication type: Dispatcher\n======================\nName:         Lerato\nSurname:      Sithole\nCity:         Pretoria\nRole:         Dispatcher\n\nPast experience:\n  2 years dispatch assistant at PostNet Centurion. Willing to relocate.\n======================\nSuggested Username: ler_sithole\nSuggested Password: L3r@toS!th\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 8,
+    "filename": "Request #8.txt",
+    "content": "Request incoming\n======================\nLook over application of Yusuf Davids.\nApplication type: Dispatcher\n======================\nName:         Yusuf\nSurname:      Davids\nCity:         Cape Town\nRole:         Dispatcher\n\nPast experience:\n  Freelance courier for 4 years. Self-managed 200+ deliveries per month.\n======================\nSuggested Username: yus_davids\nSuggested Password: Yus0f#D@v!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 9,
+    "filename": "Request #9.txt",
+    "content": "Request incoming\n======================\nLook over application of Ntombi Khumalo.\nApplication type: Dispatcher\n======================\nName:         Ntombi\nSurname:      Khumalo\nCity:         Durban\nRole:         Dispatcher\n\nPast experience:\n  1 year logistics intern at Transnet. Currently completing NQF Level 5.\n======================\nSuggested Username: nto_khumalo\nSuggested Password: Nt0mb!Khm@\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 10,
+    "filename": "Request #10.txt",
+    "content": "Request incoming\n======================\nLook over application of Brandon Ellis.\nApplication type: Dispatcher\n======================\nName:         Brandon\nSurname:      Ellis\nCity:         Port Elizabeth\nRole:         Dispatcher\n\nPast experience:\n  7 years long-haul trucking. Recently transitioned to urban logistics.\n======================\nSuggested Username: bra_ellis\nSuggested Password: Br@nd0nEl!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 11,
+    "filename": "Request #11.txt",
+    "content": "Request incoming\n======================\nLook over application of Sibusiso Mthembu.\nApplication type: Dispatcher\n======================\nName:         Sibusiso\nSurname:      Mthembu\nCity:         Johannesburg\nRole:         Dispatcher\n\nPast experience:\n  3 years at MDS Logistics as route planner. Tech-savvy with strong Excel skills.\n======================\nSuggested Username: sib_mthembu\nSuggested Password: S!bus!s0M#\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 12,
+    "filename": "Request #12.txt",
+    "content": "Request incoming\n======================\nLook over application of Chantal du Plessis.\nApplication type: Dispatcher\n======================\nName:         Chantal\nSurname:      du Plessis\nCity:         Pretoria\nRole:         Dispatcher\n\nPast experience:\n  Ex-SAPS officer transitioning to logistics. Strong discipline and time management.\n======================\nSuggested Username: cha_duplessis\nSuggested Password: Ch@ntal#Dp!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 13,
+    "filename": "Request #13.txt",
+    "content": "Request incoming\n======================\nLook over application of Rajesh Govender.\nApplication type: Dispatcher\n======================\nName:         Rajesh\nSurname:      Govender\nCity:         Durban\nRole:         Dispatcher\n\nPast experience:\n  4 years at FedEx Durban. Specialised in same-day delivery scheduling.\n======================\nSuggested Username: raj_govender\nSuggested Password: R@j3shG0v!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 14,
+    "filename": "Request #14.txt",
+    "content": "Request incoming\n======================\nLook over application of Anele Mabunda.\nApplication type: Dispatcher\n======================\nName:         Anele\nSurname:      Mabunda\nCity:         Cape Town\nRole:         Dispatcher\n\nPast experience:\n  2 years at Yuppiechef fulfilment centre as picking and packing supervisor.\n======================\nSuggested Username: ane_mabunda\nSuggested Password: An3le#M@b!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 15,
+    "filename": "Request #15.txt",
+    "content": "Request incoming\n======================\nLook over application of Werner Botha.\nApplication type: Dispatcher\n======================\nName:         Werner\nSurname:      Botha\nCity:         Johannesburg\nRole:         Dispatcher\n\nPast experience:\n  6 years at Imperial Logistics. Managed multi-stop routes across Gauteng.\n======================\nSuggested Username: wer_botha\nSuggested Password: W3rner@B0!\n======================\nACTION REQUIRED: Approve (create dispatcher account) or Reject application"
+  },
+  {
+    "id": 16,
+    "filename": "Request #16.txt",
+    "content": "Request incoming\n======================\nSystem flag: Inactive consumer account.\nUser: k_modise_x\n======================\nUsername:     k_modise_x\nFull Name:    Kagiso Modise\nUserID:       CON-102-PTA\nCity:         Pretoria\nBalance:      R150.00\nLast Active:  03/01/2026\n\nReason for flag:\n  No login or purchases detected in 48 days.\n  Account balance near minimum threshold.\n======================\nACTION REQUIRED: Freeze account or Dismiss flag"
+  },
+  {
+    "id": 17,
+    "filename": "Request #17.txt",
+    "content": "Request incoming\n======================\nSystem flag: Inactive consumer account.\nUser: z.abrahams\n======================\nUsername:     z.abrahams\nFull Name:    Zane Abrahams\nUserID:       CON-106-CPT\nCity:         Cape Town\nBalance:      R50.00\nLast Active:  01/15/2026\n\nReason for flag:\n  No activity in 56 days. Balance critically low.\n  Cannot afford any current inventory items.\n======================\nACTION REQUIRED: Freeze account or Dismiss flag"
+  },
+  {
+    "id": 18,
+    "filename": "Request #18.txt",
+    "content": "Request incoming\n======================\nConsumer budget depleted alert.\nUser: l_phiri\n======================\nUsername:     l_phiri\nFull Name:    Lebo Phiri\nUserID:       CON-109-NLP\nCity:         Nelspruit\nBalance:      R0.00\nPending Orders: ORD-2026-04 (R1899.00), ORD-2026-14 (R750.00)\n\nIssue:\n  Consumer has 2 pending orders but R0.00 budget.\n  Orders cannot be fulfilled as-is.\n======================\nACTION REQUIRED: Cancel pending orders or contact consumer"
+  },
+  {
+    "id": 19,
+    "filename": "Request #19.txt",
+    "content": "Request incoming\n======================\nBudget deposit verification request.\nUser: j.smith_88\n======================\nUsername:     j.smith_88\nFull Name:    Jason Smith\nUserID:       CON-101-CPT\nCity:         Cape Town\nCurrent Balance: R4500.00\n\nClaim:\n  Consumer claims deposit of R3000.00 made\n  on 18/02/2026 has not reflected on account.\n  Reference: EFT-CPT-2026-0248\n======================\nACTION REQUIRED: Verify deposit and update Budget field"
+  },
+  {
+    "id": 20,
+    "filename": "Request #20.txt",
+    "content": "Request incoming\n======================\nDuplicate username conflict detected.\n======================\nNew registration attempt:\n  Desired Username: t_mokoena\n  Name:             Thandeka Mokoena\n  City:             Johannesburg\n\nConflict:\n  Username 't_mokoena' already taken by\n  Tshepo Mokoena (CON-104-JHB).\n\nSuggested alternatives:\n  t_mokoena2 / tan_mokoena / thandeka_m\n======================\nACTION REQUIRED: Assign alternate username and complete registration"
+  },
+  {
+    "id": 21,
+    "filename": "Request #21.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: H&M\n======================\nBrand Name:     H&M\nBrand ID:       HNM\nContact Email:  logistics@hm.com\nRequested City: To be determined\n\nNotes:\n  Fast fashion. 500+ new SKUs per season. Requesting Cape Town warehouse slot.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 22,
+    "filename": "Request #22.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Woolworths SA\n======================\nBrand Name:     Woolworths SA\nBrand ID:       WLW\nContact Email:  supply@woolworths.co.za\nRequested City: To be determined\n\nNotes:\n  Premium local brand. Looking to expand digital wardrobe integration.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 23,
+    "filename": "Request #23.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Superbalist\n======================\nBrand Name:     Superbalist\nBrand ID:       SUP\nContact Email:  ops@superbalist.com\nRequested City: To be determined\n\nNotes:\n  Online-first SA fashion retailer. Interested in last-mile delivery services.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 24,
+    "filename": "Request #24.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Tommy Hilfiger\n======================\nBrand Name:     Tommy Hilfiger\nBrand ID:       TOM\nContact Email:  freight@tommy.com\nRequested City: To be determined\n\nNotes:\n  Premium American brand. Wants Gauteng-based distribution access.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 25,
+    "filename": "Request #25.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Calvin Klein\n======================\nBrand Name:     Calvin Klein\nBrand ID:       CLK\nContact Email:  distribution@ck.com\nRequested City: To be determined\n\nNotes:\n  High-formality brand. Focused on B2C consumer outfit scoring integration.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 26,
+    "filename": "Request #26.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Ralph Lauren\n======================\nBrand Name:     Ralph Lauren\nBrand ID:       RLN\nContact Email:  logistics@ralphlauren.com\nRequested City: To be determined\n\nNotes:\n  Luxury-tier brand. Requires white-glove delivery handling.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 27,
+    "filename": "Request #27.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Lacoste\n======================\nBrand Name:     Lacoste\nBrand ID:       LAC\nContact Email:  warehouse@lacoste.co.za\nRequested City: To be determined\n\nNotes:\n  Sports-luxury crossover. Interested in Dijkstra multi-stop routing.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 28,
+    "filename": "Request #28.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: New Balance\n======================\nBrand Name:     New Balance\nBrand ID:       NBL\nContact Email:  routes@newbalance.com\nRequested City: To be determined\n\nNotes:\n  Performance footwear. High volume, low-formality items.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 29,
+    "filename": "Request #29.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Under Armour\n======================\nBrand Name:     Under Armour\nBrand ID:       UAR\nContact Email:  freight@underarmour.com\nRequested City: To be determined\n\nNotes:\n  Sportswear brand. Requesting JHB warehouse slot near existing ADI hub.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 30,
+    "filename": "Request #30.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Converse\n======================\nBrand Name:     Converse\nBrand ID:       CNV\nContact Email:  supply@converse.com\nRequested City: To be determined\n\nNotes:\n  Casual footwear. High SKU variety, consistent demand.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 31,
+    "filename": "Request #31.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Reebok\n======================\nBrand Name:     Reebok\nBrand ID:       RBK\nContact Email:  logistics@reebok.com\nRequested City: To be determined\n\nNotes:\n  Sportswear relaunch. Targeting 18-25 consumer segment.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 32,
+    "filename": "Request #32.txt",
+    "content": "Request incoming\n======================\nNew brand partnership request received.\nBrand: Diesel\n======================\nBrand Name:     Diesel\nBrand ID:       DSL\nContact Email:  freight@diesel.com\nRequested City: To be determined\n\nNotes:\n  Premium denim brand. Requesting integration of seasonal collections.\n======================\nACTION REQUIRED: Add brand to tblBrands or Decline request"
+  },
+  {
+    "id": 33,
+    "filename": "Request #33.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Suede Classic Sneakers\n======================\nItem ID:          SHU-BLU-PUM-01\nBrand:            Puma (PUM)\nCurrent Stock:    0\nRequested Stock:  150\nUnit Price:       R1,499.00\n\nReason:\n  Item out of stock. 3 unfulfilled orders queued.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 34,
+    "filename": "Request #34.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Slim Tapered Jeans\n======================\nItem ID:          BOT-BLK-LVS-02\nBrand:            Levi's (LVS)\nCurrent Stock:    0\nRequested Stock:  150\nUnit Price:       R1,100.00\n\nReason:\n  Item out of stock. High demand in Gauteng region.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 35,
+    "filename": "Request #35.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Pro Compression Tights\n======================\nItem ID:          BOT-BLU-NIK-03\nBrand:            Nike (NIK)\nCurrent Stock:    0\nRequested Stock:  150\nUnit Price:       R850.00\n\nReason:\n  Item out of stock. Popular with fitness-focused consumers.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 36,
+    "filename": "Request #36.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Velvet Loafers\n======================\nItem ID:          SHU-RED-GUC-01\nBrand:            Gucci (GUC)\nCurrent Stock:    2\nRequested Stock:  50\nUnit Price:       R12,500.00\n\nReason:\n  Critically low stock on high-value item. Last 2 units reserved for pending orders.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 37,
+    "filename": "Request #37.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Monogram Trench Coat\n======================\nItem ID:          OUT-BRN-GUC-01\nBrand:            Gucci (GUC)\nCurrent Stock:    1\nRequested Stock:  30\nUnit Price:       R35,000.00\n\nReason:\n  Only 1 unit remaining. Flagship item \u2014 restock urgently recommended.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 38,
+    "filename": "Request #38.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Faux Fur Coat\n======================\nItem ID:          OUT-WHT-ZAR-06\nBrand:            Zara (ZAR)\nCurrent Stock:    5\nRequested Stock:  80\nUnit Price:       R2,500.00\n\nReason:\n  Winter season approaching. Stock projected to deplete within 2 weeks.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 39,
+    "filename": "Request #39.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Silk Floral Button-Up\n======================\nItem ID:          TOP-PNK-GUC-01\nBrand:            Gucci (GUC)\nCurrent Stock:    5\nRequested Stock:  50\nUnit Price:       R8,500.00\n\nReason:\n  Low stock on premium item. Summer collection driving increased demand.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 40,
+    "filename": "Request #40.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Nuptse Puffer Jacket\n======================\nItem ID:          OUT-BLK-NFB-01\nBrand:            The North Face (NFB)\nCurrent Stock:    12\nRequested Stock:  150\nUnit Price:       R6,500.00\n\nReason:\n  Seasonal spike predicted. Current stock insufficient for May\u2013June demand.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 41,
+    "filename": "Request #41.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Premium Waterproof Boots\n======================\nItem ID:          SHU-BLK-TIM-01\nBrand:            Timberland (TIM)\nCurrent Stock:    20\nRequested Stock:  150\nUnit Price:       R3,200.00\n\nReason:\n  Rainy season demand increase. Recommend preemptive restock.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 42,
+    "filename": "Request #42.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: 501 Original Jeans\n======================\nItem ID:          BOT-BLU-LVS-01\nBrand:            Levi's (LVS)\nCurrent Stock:    50\nRequested Stock:  150\nUnit Price:       R999.00\n\nReason:\n  Steady sales. Stock will deplete in approximately 3 weeks at current rate.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 43,
+    "filename": "Request #43.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Ribbed Turtleneck\n======================\nItem ID:          TOP-BLK-ZAR-05\nBrand:            Zara (ZAR)\nCurrent Stock:    40\nRequested Stock:  200\nUnit Price:       R599.00\n\nReason:\n  Fast-moving item. Recommend stock increase to 200 units for winter.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 44,
+    "filename": "Request #44.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Anti-Slip Work Boots\n======================\nItem ID:          SHU-BLK-OPT-01\nBrand:            OptiCorp Basics (OPT)\nCurrent Stock:    25\nRequested Stock:  150\nUnit Price:       R950.00\n\nReason:\n  12 units already pending in ORD-2026-29. Net available stock is 13.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 45,
+    "filename": "Request #45.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Trail Running T-Shirt\n======================\nItem ID:          TOP-GRN-NFB-03\nBrand:            The North Face (NFB)\nCurrent Stock:    40\nRequested Stock:  200\nUnit Price:       R650.00\n\nReason:\n  High demand from active consumers. Multiple repeat purchases detected.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 46,
+    "filename": "Request #46.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Lightweight Poncho\n======================\nItem ID:          OUT-GRN-OPT-04\nBrand:            OptiCorp Basics (OPT)\nCurrent Stock:    100\nRequested Stock:  300\nUnit Price:       R150.00\n\nReason:\n  Budget-tier item with extremely high volume. Restock to 300 recommended.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 47,
+    "filename": "Request #47.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Earthkeepers Loafers\n======================\nItem ID:          SHU-BRN-TIM-02\nBrand:            Timberland (TIM)\nCurrent Stock:    8\nRequested Stock:  100\nUnit Price:       R2,100.00\n\nReason:\n  Low stock. Popular formal-casual option. Restock before Autumn season.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 48,
+    "filename": "Request #48.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Striped Rugby Shirt\n======================\nItem ID:          TOP-RED-PLO-02\nBrand:            Polo (PLO)\nCurrent Stock:    8\nRequested Stock:  100\nUnit Price:       R1,800.00\n\nReason:\n  Stock running low. Heritage Day period historically drives high demand.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 49,
+    "filename": "Request #49.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Corduroy Trousers\n======================\nItem ID:          BOT-BRN-URB-06\nBrand:            UrbanWear (URB)\nCurrent Stock:    15\nRequested Stock:  100\nUnit Price:       R600.00\n\nReason:\n  Winter crossover item. Restock recommended alongside other cold-weather lines.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 50,
+    "filename": "Request #50.txt",
+    "content": "Request incoming\n======================\nRestock request submitted.\nItem: Sk8-Hi High Tops\n======================\nItem ID:          SHU-YLW-VNS-03\nBrand:            Vans (VNS)\nCurrent Stock:    22\nRequested Stock:  150\nUnit Price:       R1,299.00\n\nReason:\n  Youth market demand spike. Social media trend detected for this colourway.\n======================\nACTION REQUIRED: Approve restock (update Quantity_Stock) or Dismiss"
+  },
+  {
+    "id": 51,
+    "filename": "Request #51.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Ribbed Turtleneck\n======================\nItem ID:       TOP-BLK-ZAR-05\nBrand:         Zara\nCurrent Price: R599.00\nNew Price:     R649.00\nChange:        R50.00 increase\n\nReason:\n  Cotton thread cost increase of 12%. Zara adjusting all knitwear lines.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 52,
+    "filename": "Request #52.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: 501 Original Jeans\n======================\nItem ID:       BOT-BLU-LVS-01\nBrand:         Levi's\nCurrent Price: R999.00\nNew Price:     R1,099.00\nChange:        R100.00 increase\n\nReason:\n  Raw denim import tariffs increased. Levi's adjusting SA pricing accordingly.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 53,
+    "filename": "Request #53.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Nuptse Puffer Jacket\n======================\nItem ID:       OUT-BLK-NFB-01\nBrand:         The North Face\nCurrent Price: R6,500.00\nNew Price:     R6,999.00\nChange:        R499.00 increase\n\nReason:\n  Winter season price revision. NFB standard seasonal markup applied.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 54,
+    "filename": "Request #54.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Stan Smith Classics\n======================\nItem ID:       SHU-WHT-ADI-01\nBrand:         Adidas\nCurrent Price: R1,899.00\nNew Price:     R1,699.00\nChange:        R200.00 decrease\n\nReason:\n  Promotional price reduction. Adidas SA clearance drive for Q1 2026.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 55,
+    "filename": "Request #55.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Classic Oxford Shirt\n======================\nItem ID:       TOP-WHT-PLO-01\nBrand:         Polo\nCurrent Price: R1,500.00\nNew Price:     R1,650.00\nChange:        R150.00 increase\n\nReason:\n  Fabric sourcing costs increased. Polo adjusting formal wear range.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 56,
+    "filename": "Request #56.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Velvet Loafers\n======================\nItem ID:       SHU-RED-GUC-01\nBrand:         Gucci\nCurrent Price: R12,500.00\nNew Price:     R13,900.00\nChange:        R1,400.00 increase\n\nReason:\n  Luxury goods inflation adjustment. Euro-ZAR exchange rate impact.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 57,
+    "filename": "Request #57.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Monogram Trench Coat\n======================\nItem ID:       OUT-BRN-GUC-01\nBrand:         Gucci\nCurrent Price: R35,000.00\nNew Price:     R38,500.00\nChange:        R3,500.00 increase\n\nReason:\n  Annual Gucci price revision. All flagship items affected globally.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 58,
+    "filename": "Request #58.txt",
+    "content": "Request incoming\n======================\nPrice adjustment request submitted.\nItem: Retro Track Jacket\n======================\nItem ID:       TOP-YLW-ADI-01\nBrand:         Adidas\nCurrent Price: R1,299.00\nNew Price:     R1,149.00\nChange:        R150.00 decrease\n\nReason:\n  End-of-line item. Adidas requesting 12% discount to clear remaining stock.\n======================\nACTION REQUIRED: Approve or Reject price change"
+  },
+  {
+    "id": 59,
+    "filename": "Request #59.txt",
+    "content": "Request incoming\n======================\nNew inventory item submission.\nBrand: Adidas (ADI)\n======================\nItem ID:         SHU-BLK-ADI-05\nItem Name:       Ultraboost 23\nCategory:        Shoes\nColor Family:    Black\nPrice:           R3,200.00\nStarting Stock:  50\nWeight (kg):     0.85\nVolume (L):      6\nWarmth Rating:   5/10\nFormality Score: 3/10\n\nNotes:\n  New flagship running shoe. High consumer interest.\n======================\nACTION REQUIRED: Add item to tblInventory or Decline submission"
+  },
+  {
+    "id": 60,
+    "filename": "Request #60.txt",
+    "content": "Request incoming\n======================\nNew inventory item submission.\nBrand: Nike (NIK)\n======================\nItem ID:         TOP-BLK-NIK-04\nItem Name:       Dri-FIT Training Tee\nCategory:        Top\nColor Family:    Black\nPrice:           R799.00\nStarting Stock:  100\nWeight (kg):     0.2\nVolume (L):      1\nWarmth Rating:   2/10\nFormality Score: 1/10\n\nNotes:\n  Performance training shirt. Complements existing NIK line.\n======================\nACTION REQUIRED: Add item to tblInventory or Decline submission"
+  },
+  {
+    "id": 61,
+    "filename": "Request #61.txt",
+    "content": "Request incoming\n======================\nNew inventory item submission.\nBrand: Zara (ZAR)\n======================\nItem ID:         BOT-BLK-ZAR-07\nItem Name:       High-Waist Tailored Pants\nCategory:        Bottom\nColor Family:    Black\nPrice:           R1,299.00\nStarting Stock:  60\nWeight (kg):     0.4\nVolume (L):      2\nWarmth Rating:   5/10\nFormality Score: 8/10\n\nNotes:\n  Autumn/Winter new release. High formality score.\n======================\nACTION REQUIRED: Add item to tblInventory or Decline submission"
+  },
+  {
+    "id": 62,
+    "filename": "Request #62.txt",
+    "content": "Request incoming\n======================\nNew inventory item submission.\nBrand: Vans (VNS)\n======================\nItem ID:         SHU-RED-VNS-04\nItem Name:       Era Low Tops\nCategory:        Shoes\nColor Family:    Red\nPrice:           R999.00\nStarting Stock:  75\nWeight (kg):     0.7\nVolume (L):      4\nWarmth Rating:   3/10\nFormality Score: 2/10\n\nNotes:\n  New colourway release for Spring 2026 range.\n======================\nACTION REQUIRED: Add item to tblInventory or Decline submission"
+  },
+  {
+    "id": 63,
+    "filename": "Request #63.txt",
+    "content": "Request incoming\n======================\nNew inventory item submission.\nBrand: Polo (PLO)\n======================\nItem ID:         OUT-NVY-PLO-03\nItem Name:       Quilted Gilet\nCategory:        Outerwear\nColor Family:    Navy\nPrice:           R2,200.00\nStarting Stock:  40\nWeight (kg):     0.6\nVolume (L):      4\nWarmth Rating:   6/10\nFormality Score: 7/10\n\nNotes:\n  Smart-casual outerwear addition to Polo range.\n======================\nACTION REQUIRED: Add item to tblInventory or Decline submission"
+  },
+  {
+    "id": 64,
+    "filename": "Request #64.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-VAN-02\n======================\nVehicle ID:       VEH-VAN-02\nRegistration:     CJ 112-999\nVehicle Type:     Sprinter Panel Van\nCurrent Status:   Maintenance\nRequested Status: Available\n\nReason:\n  Scheduled maintenance complete. Vehicle cleared by mechanic. Ready to return to fleet.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 65,
+    "filename": "Request #65.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-BIK-02\n======================\nVehicle ID:       VEH-BIK-02\nRegistration:     GP 987-654\nVehicle Type:     Delivery Scooter\nCurrent Status:   On Route\nRequested Status: Available\n\nReason:\n  Dispatcher dsp_gauteng2 confirms all deliveries completed. Vehicle returning to depot.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 66,
+    "filename": "Request #66.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-HVR-01\n======================\nVehicle ID:       VEH-HVR-01\nRegistration:     GP 555-888\nVehicle Type:     Heavy Freight Rig\nCurrent Status:   On Route\nRequested Status: Maintenance\n\nReason:\n  Driver reported engine warning light during transit. Vehicle diverted to depot. Requires inspection.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 67,
+    "filename": "Request #67.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-BIK-01\n======================\nVehicle ID:       VEH-BIK-01\nRegistration:     CA 123-456\nVehicle Type:     Delivery Scooter\nCurrent Status:   Available\nRequested Status: Maintenance\n\nReason:\n  Rear brake pad worn below safe limit during pre-dispatch inspection. Must be serviced before next run.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 68,
+    "filename": "Request #68.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-TRK-01\n======================\nVehicle ID:       VEH-TRK-01\nRegistration:     GP 334-111\nVehicle Type:     Medium Box Truck\nCurrent Status:   Available\nRequested Status: On Route\n\nReason:\n  Dispatcher dsp_gauteng1 requesting dispatch clearance for 4-stop JHB route (ORD-2026-02, 16, 26, 28).\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 69,
+    "filename": "Request #69.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-TRK-02\n======================\nVehicle ID:       VEH-TRK-02\nRegistration:     CA 777-222\nVehicle Type:     Medium Box Truck\nCurrent Status:   Available\nRequested Status: On Route\n\nReason:\n  Dispatcher dsp_cape requesting dispatch for Cape Town 3-stop route (ORD-2026-06, 23, 25).\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 70,
+    "filename": "Request #70.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-VAN-01\n======================\nVehicle ID:       VEH-VAN-01\nRegistration:     ND 445-882\nVehicle Type:     Sprinter Panel Van\nCurrent Status:   Available\nRequested Status: On Route\n\nReason:\n  Dispatcher dsp_dbn requesting dispatch for Durban 2-stop route (ORD-2026-13, 21).\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 71,
+    "filename": "Request #71.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-BIK-02\n======================\nVehicle ID:       VEH-BIK-02\nRegistration:     GP 987-654\nVehicle Type:     Delivery Scooter\nCurrent Status:   On Route\nRequested Status: Maintenance\n\nReason:\n  Scooter involved in minor collision at delivery point. No injuries. Damage to front fairing. Needs panel repair.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 72,
+    "filename": "Request #72.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-HVR-01\n======================\nVehicle ID:       VEH-HVR-01\nRegistration:     GP 555-888\nVehicle Type:     Heavy Freight Rig\nCurrent Status:   Maintenance\nRequested Status: Available\n\nReason:\n  Post-inspection report complete. Engine fault was sensor-related, not mechanical. Cleared for service.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 73,
+    "filename": "Request #73.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-VAN-02\n======================\nVehicle ID:       VEH-VAN-02\nRegistration:     CJ 112-999\nVehicle Type:     Sprinter Panel Van\nCurrent Status:   Maintenance\nRequested Status: On Route\n\nReason:\n  Dispatcher dsp_cape requesting urgent deployment of VAN-02 for overflow CPT deliveries.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 74,
+    "filename": "Request #74.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-TRK-01\n======================\nVehicle ID:       VEH-TRK-01\nRegistration:     GP 334-111\nVehicle Type:     Medium Box Truck\nCurrent Status:   Available\nRequested Status: Maintenance\n\nReason:\n  Annual roadworthy test due. Vehicle must be removed from active fleet until certificate renewed.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 75,
+    "filename": "Request #75.txt",
+    "content": "Request incoming\n======================\nVehicle status change request.\nVehicle: VEH-BIK-01\n======================\nVehicle ID:       VEH-BIK-01\nRegistration:     CA 123-456\nVehicle Type:     Delivery Scooter\nCurrent Status:   Maintenance\nRequested Status: Available\n\nReason:\n  Brake service completed. Safety check passed. Scooter cleared to return to active fleet.\n======================\nACTION REQUIRED: Approve status change or Reject request"
+  },
+  {
+    "id": 76,
+    "filename": "Request #76.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-04\n======================\nOrder ID:     ORD-2026-04\nCustomer:     l_phiri (CON-109-NLP)\nItem:         Stan Smith Classics (SHU-WHT-ADI-01)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  Order has been Pending for 18 days with no vehicle assigned. Consumer requesting update.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 77,
+    "filename": "Request #77.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-06\n======================\nOrder ID:     ORD-2026-06\nCustomer:     sarah_j9 (CON-105-PLZ)\nItem:         Monogram Trench Coat (OUT-BRN-GUC-01)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  R35,000 order has been Pending for 18 days. High-value consumer requesting priority dispatch.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 78,
+    "filename": "Request #78.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-08\n======================\nOrder ID:     ORD-2026-08\nCustomer:     t_mokoena (CON-104-JHB)\nItem:         Old Skool Skate Shoes (SHU-GRN-VNS-01)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  Quantity 2 order stuck in Pending. Consumer has sufficient budget. No vehicle assigned.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 79,
+    "filename": "Request #79.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-02\n======================\nOrder ID:     ORD-2026-02\nCustomer:     chloe.v (CON-103-BFN)\nItem:         Nuptse Puffer Jacket (OUT-BLK-NFB-01)\nOrder Date:   18/02/2026\nStatus:       On Route\n\nIssue:\n  Order On Route for 21 days. Consumer reports no delivery received. Possible route issue.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 80,
+    "filename": "Request #80.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-03\n======================\nOrder ID:     ORD-2026-03\nCustomer:     t_mokoena (CON-104-JHB)\nItem:         Retro Track Jacket (TOP-YLW-ADI-01)\nOrder Date:   20/02/2026\nStatus:       On Route\n\nIssue:\n  On Route for 19 days via VEH-BIK-01. Consumer reports package not arrived.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 81,
+    "filename": "Request #81.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-10\n======================\nOrder ID:     ORD-2026-10\nCustomer:     chloe.v (CON-103-BFN)\nItem:         Tailored Linen Trousers (BOT-WHT-GUC-01)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  Quantity 4 order. High-value consumer with R12,500 balance. Requesting priority handling.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 82,
+    "filename": "Request #82.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-12\n======================\nOrder ID:     ORD-2026-12\nCustomer:     z.abrahams (CON-106-CPT)\nItem:         Classic Slip-Ons (SHU-WHT-VNS-02)\nOrder Date:   20/02/2026\nStatus:       On Route\n\nIssue:\n  Consumer reports item received was wrong colour. Received Black, ordered White. Possible warehouse pick error.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 83,
+    "filename": "Request #83.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-14\n======================\nOrder ID:     ORD-2026-14\nCustomer:     l_phiri (CON-109-NLP)\nItem:         Lightweight Poncho (OUT-GRN-OPT-04)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  Quantity 5 order but consumer budget is R0.00. Order cannot be fulfilled. Awaiting resolution.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 84,
+    "filename": "Request #84.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-17\n======================\nOrder ID:     ORD-2026-17\nCustomer:     t_mokoena (CON-104-JHB)\nItem:         Velvet Loafers (SHU-RED-GUC-01)\nOrder Date:   20/02/2026\nStatus:       On Route\n\nIssue:\n  R12,500 Gucci order On Route for 19 days. No delivery confirmation. Consumer very dissatisfied.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 85,
+    "filename": "Request #85.txt",
+    "content": "Request incoming\n======================\nOrder review request submitted.\nOrder ID: ORD-2026-22\n======================\nOrder ID:     ORD-2026-22\nCustomer:     l_phiri (CON-109-NLP)\nItem:         Striped Rugby Shirt (TOP-RED-PLO-02)\nOrder Date:   21/02/2026\nStatus:       Pending\n\nIssue:\n  Quantity 2. Consumer has R0.00 balance \u2014 order cannot proceed. Requires admin intervention.\n======================\nACTION REQUIRED: Investigate order or Escalate to dispatcher"
+  },
+  {
+    "id": 86,
+    "filename": "Request #86.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: H&M (HNM)\n======================\nWarehouse Name:   HNM CPT Mega Store Hub\nLinked Brand:     H&M (HNM)\nCity:             Cape Town\nX Coordinate:     120\nY Coordinate:     870\n\nNotes:\n  Adjacent to WH-LVS-01. High volume expected.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 87,
+    "filename": "Request #87.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Woolworths SA (WLW)\n======================\nWarehouse Name:   WLW JHB Northgate Depot\nLinked Brand:     Woolworths SA (WLW)\nCity:             Johannesburg\nX Coordinate:     505\nY Coordinate:     505\n\nNotes:\n  Central JHB location. Close to OPT hub.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 88,
+    "filename": "Request #88.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Tommy Hilfiger (TOM)\n======================\nWarehouse Name:   TOM GTA Premium Vault\nLinked Brand:     Tommy Hilfiger (TOM)\nCity:             Pretoria\nX Coordinate:     515\nY Coordinate:     495\n\nNotes:\n  Premium storage. Requires climate control.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 89,
+    "filename": "Request #89.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Calvin Klein (CLK)\n======================\nWarehouse Name:   CLK CPT Harbour Logistics\nLinked Brand:     Calvin Klein (CLK)\nCity:             Cape Town\nX Coordinate:     145\nY Coordinate:     860\n\nNotes:\n  Near port for import processing.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 90,
+    "filename": "Request #90.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Lacoste (LAC)\n======================\nWarehouse Name:   LAC DBN Coastal Depot\nLinked Brand:     Lacoste (LAC)\nCity:             Durban\nX Coordinate:     800\nY Coordinate:     180\n\nNotes:\n  Eastern coastal node. Serves DBN and PLZ.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 91,
+    "filename": "Request #91.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: New Balance (NBL)\n======================\nWarehouse Name:   NBL JHB Eastrand Hub\nLinked Brand:     New Balance (NBL)\nCity:             Johannesburg\nX Coordinate:     520\nY Coordinate:     510\n\nNotes:\n  Near WH-ADI-01. Shared loading zone.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 92,
+    "filename": "Request #92.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Under Armour (UAR)\n======================\nWarehouse Name:   UAR PTA Performance Centre\nLinked Brand:     Under Armour (UAR)\nCity:             Pretoria\nX Coordinate:     490\nY Coordinate:     520\n\nNotes:\n  Adjacent to WH-NIK-01. Sports brands cluster.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 93,
+    "filename": "Request #93.txt",
+    "content": "Request incoming\n======================\nNew warehouse registration request.\nBrand: Converse (CNV)\n======================\nWarehouse Name:   CNV CPT Woodstock Annex\nLinked Brand:     Converse (CNV)\nCity:             Cape Town\nX Coordinate:     165\nY Coordinate:     855\n\nNotes:\n  Near WH-VNS-01 and WH-ZAR-01. Casual brands corridor.\n  Warehouse becomes active upon brand approval.\n  Coordinates will be added to Dijkstra routing grid.\n======================\nACTION REQUIRED: Register warehouse or Decline request"
+  },
+  {
+    "id": 94,
+    "filename": "Request #94.txt",
+    "content": "Request incoming\n======================\nEmergency: Critical inventory shortage.\nMultiple items simultaneously out of stock.\n======================\nOut of Stock Items:\n  1. SHU-BLU-PUM-01 - Suede Classic Sneakers  (Puma)\n  2. BOT-BLK-LVS-02 - Slim Tapered Jeans      (Levi's)\n  3. BOT-BLU-NIK-03 - Pro Compression Tights  (Nike)\n\nTotal unfulfilled orders affected: 7\nEstimated revenue loss if unresolved: R14,247.00\n\nRecommendation:\n  Bulk restock all three simultaneously to\n  reduce warehouse processing overhead.\n======================\nACTION REQUIRED: Approve bulk restock or handle individually"
+  },
+  {
+    "id": 95,
+    "filename": "Request #95.txt",
+    "content": "Request incoming\n======================\nFleet capacity alert: Dispatch overload risk.\n======================\nCurrent Fleet Status:\n  VEH-BIK-01  - Available\n  VEH-BIK-02  - On Route\n  VEH-VAN-01  - Available\n  VEH-VAN-02  - Maintenance\n  VEH-TRK-01  - Available\n  VEH-TRK-02  - Available\n  VEH-HVR-01  - On Route\n\nPending Orders: 15 orders awaiting dispatch\nAvailable Vehicles: 4\n\nRisk:\n  Current available fleet may be insufficient\n  to dispatch all pending orders in one run.\n  3 vehicles are unavailable (Maintenance/Route).\n======================\nACTION REQUIRED: Assess and plan dispatch schedule"
+  },
+  {
+    "id": 96,
+    "filename": "Request #96.txt",
+    "content": "Request incoming\n======================\nAdmin account creation request.\nSubmitted by: admin_nzo (ADM-002-PTA)\n======================\nRequested Role:  Admin\nName:            Dineo\nSurname:         Mahlangu\nCity:            Johannesburg\nDepartment:      Operations Manager\n\nMotivation:\n  Current admin team (2 admins) is insufficient\n  for growing request volume. Dineo will oversee\n  JHB and PTA operations exclusively.\n\nSuggested Username: din_mahlangu\nSuggested Password: D!n30Mhl@ng\n======================\nACTION REQUIRED: Create admin account or Reject"
+  },
+  {
+    "id": 97,
+    "filename": "Request #97.txt",
+    "content": "Request incoming\n======================\nPassword reset request.\nUser: d.naidoo\n======================\nUsername:     d.naidoo\nFull Name:    Devan Naidoo\nUserID:       CON-108-DBN\nCity:         Durban\nRole:         Consumer\n\nIssue:\n  Consumer locked out of account after 5 failed\n  login attempts. Requesting admin password reset.\n\nSuggested New Password: D3v@nN_Reset!\n======================\nACTION REQUIRED: Reset password in tblUsers or Decline"
+  },
+  {
+    "id": 98,
+    "filename": "Request #98.txt",
+    "content": "Request incoming\n======================\nBrand contract review: Gucci (GUC)\n======================\nBrand Name:    Gucci\nBrand ID:      GUC\nContact Email: operations@gucci.com\n\nIssue:\n  Gucci representative reports 3 high-value items\n  have had stock levels drop to critically low:\n    - SHU-RED-GUC-01 (Velvet Loafers):       2 units\n    - OUT-BRN-GUC-01 (Monogram Trench Coat): 1 unit\n    - TOP-PNK-GUC-01 (Silk Floral Button-Up): 5 units\n\n  Gucci requesting urgent restock across all 3 items\n  and a review of their warehouse (WH-GUC-01) capacity.\n======================\nACTION REQUIRED: Initiate restock and warehouse review"
+  },
+  {
+    "id": 99,
+    "filename": "Request #99.txt",
+    "content": "Request incoming\n======================\nConsumer role upgrade request.\nUser: m_fourie\n======================\nUsername:     m_fourie\nFull Name:    Michelle Fourie\nUserID:       CON-107-PTA\nCity:         Pretoria\nCurrent Role: Consumer\nBalance:      R6700.00\n\nRequest:\n  Consumer has submitted application to become\n  a Brand Ambassador (upgraded consumer tier).\n  She has made 12 purchases totalling R24,800.\n  Requesting access to bulk order discounts.\n\nNote:\n  No 'Brand Ambassador' role currently exists\n  in the system. Admin must decide whether to\n  create this tier or handle manually.\n======================\nACTION REQUIRED: Approve role change or Decline request"
+  },
+  {
+    "id": 100,
+    "filename": "Request #100.txt",
+    "content": "Request incoming\n======================\nSystem integrity alert: Orphaned order detected.\n======================\nOrder ID:   ORD-2026-07\nCustomer:   d.naidoo (CON-108-DBN)\nItem:       TOP-WHT-TIM-01 (Heavyweight Work Tee)\nVehicle:    VEH-TRK-02\nStatus:     Delivered\nQuantity:   15\nOrder Date: 10/02/2026\n\nIssue:\n  Order ORD-2026-07 has Quantity = 15 but\n  tblInventory shows TOP-WHT-TIM-01 stock was\n  only reduced by 1. Possible data integrity error.\n\n  Additionally, VEH-TRK-02 (Max Weight: 2500kg)\n  was assigned despite 15 units of a 0.3kg item\n  being well within scooter capacity.\n  Vehicle assignment may be suboptimal.\n======================\nACTION REQUIRED: Verify stock deduction and reassess vehicle logic"
+  }
+]
